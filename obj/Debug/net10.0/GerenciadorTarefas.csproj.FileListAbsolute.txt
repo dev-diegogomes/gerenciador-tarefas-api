@@ -30,7 +30,6 @@ D:\Vs\GerenciadorTarefas\GerenciadorTarefas\obj\Debug\net10.0\jsmodules\jsmodule
 D:\Vs\GerenciadorTarefas\GerenciadorTarefas\obj\Debug\net10.0\scopedcss\scopedcss.cache
 D:\Vs\GerenciadorTarefas\GerenciadorTarefas\obj\Debug\net10.0\scopedcss\bundle\GerenciadorTarefas.styles.css
 D:\Vs\GerenciadorTarefas\GerenciadorTarefas\obj\Debug\net10.0\compressed\73zaxnpj2e-{0}-tchfgznwy8-tchfgznwy8.gz
-D:\Vs\GerenciadorTarefas\GerenciadorTarefas\obj\Debug\net10.0\compressed\2eve9egdb9-{0}-qtrhx3l8k5-qtrhx3l8k5.gz
 D:\Vs\GerenciadorTarefas\GerenciadorTarefas\obj\Debug\net10.0\compressed\a20wn8p86j-{0}-v1vy2to33n-v1vy2to33n.gz
 D:\Vs\GerenciadorTarefas\GerenciadorTarefas\obj\Debug\net10.0\compressed\9f45mjn85b-{0}-ysew0n4kjn-ysew0n4kjn.gz
 D:\Vs\GerenciadorTarefas\GerenciadorTarefas\obj\Debug\net10.0\staticwebassets.build.json
@@ -163,3 +162,4 @@ D:\Vs\GerenciadorTarefas\GerenciadorTarefas\bin\Debug\net10.0\runtimes\win-x64\n
 D:\Vs\GerenciadorTarefas\GerenciadorTarefas\bin\Debug\net10.0\runtimes\win-x86\native\e_sqlite3.dll
 D:\Vs\GerenciadorTarefas\GerenciadorTarefas\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
 D:\Vs\GerenciadorTarefas\GerenciadorTarefas\obj\Debug\net10.0\GerenciadorTarefas.sourcelink.json
+D:\Vs\GerenciadorTarefas\GerenciadorTarefas\obj\Debug\net10.0\compressed\2eve9egdb9-{0}-nsk7khmwyb-nsk7khmwyb.gz

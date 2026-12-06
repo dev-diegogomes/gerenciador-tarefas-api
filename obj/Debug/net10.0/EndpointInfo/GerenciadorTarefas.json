@@ -192,10 +192,12 @@
         "type": "object",
         "properties": {
           "titulo": {
+            "maxLength": 100,
             "minLength": 3,
             "type": "string"
           },
           "descricao": {
+            "maxLength": 500,
             "minLength": 1,
             "type": "string"
           }
@@ -210,6 +212,7 @@
         "type": "object",
         "properties": {
           "titulo": {
+            "maxLength": 100,
             "minLength": 3,
             "type": "string"
           },

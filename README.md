@@ -172,6 +172,23 @@ O projeto utiliza **SQLite** com **Entity Framework Core** para persistência do
 
 As migrations permitem controlar a criação e a evolução da estrutura do banco de dados.
 
+## Decisões técnicas
+
+- **API REST:** escolhida para disponibilizar as funcionalidades de gerenciamento de tarefas por meio de endpoints HTTP.
+- **SQLite:** utilizado por ser um banco de dados local, leve e de fácil configuração, sem necessidade de um servidor externo.
+- **Entity Framework Core:** utilizado para realizar o mapeamento objeto-relacional (ORM) e facilitar as operações de persistência dos dados.
+- **DTOs:** utilizados para controlar os dados recebidos e retornados pela API, separando os contratos de comunicação das entidades do banco.
+- **Services:** utilizados para separar as regras de negócio dos Controllers, melhorando a organização e a manutenção do código.
+- **Migrations:** utilizadas para versionar e atualizar a estrutura do banco de dados.
+
+## Melhorias futuras
+
+- Implementar autenticação e autorização de usuários.
+- Adicionar filtros e paginação na listagem de tarefas.
+- Desenvolver testes unitários e de integração.
+- Implementar registro de logs para acompanhamento de erros e operações.
+- Adicionar funcionalidades de pesquisa e ordenação de tarefas.
+
 ## Testes da API
 
 Os endpoints foram testados utilizando o Swagger, verificando o funcionamento das operações CRUD e das validações implementadas.
