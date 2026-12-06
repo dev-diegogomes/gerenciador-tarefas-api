@@ -162,3 +162,4 @@ D:\Vs\GerenciadorTarefas\GerenciadorTarefas\bin\Debug\net10.0\runtimes\win-arm64
 D:\Vs\GerenciadorTarefas\GerenciadorTarefas\bin\Debug\net10.0\runtimes\win-x64\native\e_sqlite3.dll
 D:\Vs\GerenciadorTarefas\GerenciadorTarefas\bin\Debug\net10.0\runtimes\win-x86\native\e_sqlite3.dll
 D:\Vs\GerenciadorTarefas\GerenciadorTarefas\bin\Debug\net10.0\Microsoft.VisualStudio.SolutionPersistence.dll
+D:\Vs\GerenciadorTarefas\GerenciadorTarefas\obj\Debug\net10.0\GerenciadorTarefas.sourcelink.json

@@ -9,5 +9,6 @@ namespace GerenciadorTarefas.Services.Interfaces
         Task<TarefaRespostaDto> CriarAsync(CriarTarefaDto dto);
         Task<bool> AtualizarAsync(int id, AtualizarTarefaDto dto);
         Task<bool> ExcluirAsync(int id);
+        Task<bool> AtualizarStatusAsync(int id, AtualizarStatusTarefaDto dto);
     }
 }

@@ -2,8 +2,8 @@
 {
     public enum StatusTarefa
     {
-        Pendente,
-        EmAndamento,
-        Concluida
+        Pendente, //0
+        EmAndamento, //1
+        Concluida //2
     }
 }
